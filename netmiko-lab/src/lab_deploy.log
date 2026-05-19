@@ -1,0 +1,53 @@
+2026-05-19 15:32:16,024 - INFO - Attempting to connect to 192.168.1.101 (R1)
+2026-05-19 15:32:16,031 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 15:32:18,567 - INFO - Authentication (password) failed.
+2026-05-19 15:32:18,568 - ERROR - Failed on 192.168.1.101: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.101:22
+
+
+Authentication failed.
+2026-05-19 15:32:18,569 - INFO - Attempting to connect to 192.168.1.102 (R2)
+2026-05-19 15:32:18,573 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 15:32:21,128 - INFO - Authentication (password) failed.
+2026-05-19 15:32:21,129 - ERROR - Failed on 192.168.1.102: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.102:22
+
+
+Authentication failed.
+2026-05-19 15:32:21,130 - INFO - Attempting to connect to 192.168.1.103 (R3)
+2026-05-19 15:32:21,137 - INFO - Connected (version 2.0, client Cisco-1.25)
+2026-05-19 15:32:23,481 - INFO - Authentication (password) failed.
+2026-05-19 15:32:23,482 - ERROR - Failed on 192.168.1.103: Authentication to device failed.
+
+Common causes of this problem are:
+1. Invalid username and password
+2. Incorrect SSH-key file
+3. Connecting to the wrong device
+
+Device settings: cisco_ios 192.168.1.103:22
+
+
+Authentication failed.
+2026-05-19 15:32:23,483 - INFO - Attempting to connect to 192.168.1.104 (R4)
+2026-05-19 15:32:26,558 - ERROR - Failed on 192.168.1.104: TCP connection to device failed.
+
+Common causes of this problem are:
+1. Incorrect hostname or IP address.
+2. Wrong TCP port.
+3. Intermediate firewall blocking access.
+
+Device settings: cisco_ios 192.168.1.104:22
+
+
